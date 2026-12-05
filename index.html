@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Night Cities — Mumbai, Tokyo, New York, Paris</title>
+<meta name="description" content="Four cities at night, drawn in light with p5.js: windows switching on and off through the night, traffic streaming along the streets, reflections on the water.">
+<meta name="theme-color" content="#06070f">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=8">
+</head>
+<body>
+
+<div id="stage" role="img" aria-label="A city at night."></div>
+<div class="vignette" aria-hidden="true"></div>
+
+<header class="title">
+  <h1>Night Cities</h1>
+  <p id="caption">&nbsp;</p>
+  <p class="keys" aria-hidden="true">1–4 city · ← → move through the night · H haze · Space pause · M sound</p>
+</header>
+
+<div class="bar">
+  <nav class="cities" aria-label="City">
+    <button data-city="mumbai" aria-pressed="true" title="Mumbai (1)">Mumbai</button>
+    <button data-city="tokyo" aria-pressed="false" title="Tokyo (2)">Tokyo</button>
+    <button data-city="nyc" aria-pressed="false" title="New York (3)">New York</button>
+    <button data-city="paris" aria-pressed="false" title="Paris (4)">Paris</button>
+  </nav>
+  <p class="readout" id="readout" aria-hidden="true">—</p>
+  <nav class="actions" aria-label="Controls">
+    <button id="haze" title="Haze (H)" aria-pressed="false">Haze</button>
+    <button id="pause" title="Pause (Space)" aria-pressed="false">Pause</button>
+    <button id="sound" title="Sound (M)" aria-pressed="false">Sound</button>
+  </nav>
+</div>
+<p class="sr-only" id="announce" aria-live="polite"></p>
+
+<script src="lib/p5.min.js"></script>
+<script src="lib/p5.sound.min.js"></script>
+<script src="engine.js?v=8"></script>
+<script src="cities.js?v=8"></script>
+<script src="sound.js?v=8"></script>
+<script src="sketch.js?v=8"></script>
+</body>
+</html>
