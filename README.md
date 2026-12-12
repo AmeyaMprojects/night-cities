@@ -15,4 +15,3 @@ Sound (p5.sound, off until you press Sound): a city hum and the wash of traffic,
 
 Run locally: `python3 -m http.server 8455` and open http://127.0.0.1:8455/.
 
-Built with Claude Code.
