@@ -2,6 +2,10 @@
 
 Four cities at night, drawn in light with p5.js: Mumbai, Tokyo, New York and Paris. Windows switch on and off as the night deepens toward 3 am and thins out before dawn, traffic streams along the streets as headlights and taillights, and the water reflects it all.
 
+**Live:** https://ameyamprojects.github.io/night-cities/
+
+![Night Cities: Mumbai at night, with lit towers above the bay and traffic along the sea road](img/screenshot.jpg)
+
 - **Mumbai** — the Queen's Necklace: a curve of golden lamps along the bay, mid-rise blocks lit by sodium lamps and tubelights, black-and-yellow taxis and autos on the sea road, fairy lights on a few facades, a cable-stayed bridge far out on the water. Haze turns on the monsoon.
 - **Tokyo** — towers with red aircraft lights, vertical neon signs in an invented script, rooftop screens, trains on the viaduct (none between the last train and the first), and a wet street where the crossing empties into a scramble.
 - **New York** — a grid of towers with art deco crowns traced in light, a suspension bridge strung with cable lights, cabs on the river drive, steam off the rooftops.
